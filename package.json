@@ -1,0 +1,25 @@
+{
+  "name": "mtg-rag-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MTG RAG Backend Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "vercel-dev": "vercel dev"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "weaviate-client": "^3.0.0",
+    "@vercel/node": "^3.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
